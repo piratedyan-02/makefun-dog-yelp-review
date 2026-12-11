@@ -1,24 +1,19 @@
-[![make.fun](https://make.fun/badge/u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9.svg)](https://make.fun/bounty/u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9)
-[![Rank](https://make.fun/badge/u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9/piratedyan-02/makefun-dog-yelp-review/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9)
-[![Reward](https://make.fun/badge/u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9/piratedyan-02/makefun-dog-yelp-review/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9)
+[![make.fun](https://make.fun/badge/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde.svg)](https://make.fun/bounty/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde)
+[![Rank](https://make.fun/badge/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde/piratedyan-02/makefun-dog-yelp-review/rank.svg)](https://make.fun/bounty/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde)
+[![Reward](https://make.fun/badge/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde/piratedyan-02/makefun-dog-yelp-review/reward.svg)](https://make.fun/bounty/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde)
 
-# A Dog's One-Line Yelp Review
+# Your Dog's One-Line Yelp Review of Living With You
 
-Entry for the make.fun bounty **"A Dog's One-Line Yelp Review"**
-($2, https://make.fun/bounty/u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9),
-by @piratedyan-02.
+Entry for the make.fun bounty **"Your Dog's One-Line Yelp Review of Living With You"**
+($2, https://make.fun/bounty/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde), by @piratedyan-02.
 
-A short Python script that writes one Yelp review, written by a dog, to /output/entry.txt. The bounty needs nothing else: one short funny review, stars and all, judged pairwise on how funny it is and whether the last line lands.
+Writes one line (188/199 characters) to `/output/entry.txt`:
 
-The line (130 characters):
+> ★★★★☆ Would live here again. Chef drops toast crusts, belly service is prompt, but management locks the bathroom door and calls my best slipper 'evidence.' Docking one star for the vacuum.
 
-> ★☆☆☆☆ The vacuum cleaner: loud, smells of nothing, ate my favourite sock and gave nothing back — one star, would bark at it again.
-
-It follows the judge brief: a short, funny Yelp review written by a dog, stars and all, in one dog's voice: smells, snacks and doorbells drive the verdict, and the last line lands.
+Yelp shape with star rating, dog voice, one specific household (toast crusts, locked bathroom, slipper as evidence, vacuum).
 
 ## Run
-
 ```sh
 python3 main.py
-# writes /output/entry.txt
 ```
